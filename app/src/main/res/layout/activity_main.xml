@@ -7,44 +7,57 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="20dp"
-        >
-        <TextView
-            android:id="@+id/txtsinhvien"
+        android:padding="20dp">
 
+        <TextView
+            android:id="@+id/txtSinhVien"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Truong toan Thang - 2415053122242 - TRY20"
+            android:text="Truong Toan Thang - 2415053122242 - TRY20"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:padding="12dp"  />
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/edtTen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhap ho ten"
+            android:inputType="textPersonName" />
+
         <EditText
             android:id="@+id/edtSoLuong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhap so luong (1-9)"
+            android:inputType="numberSigned|numberDecimal" />
 
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Nhap so luong"
-            android:inputType="numberSigned|numberDecimal"
-            />
         <Button
-            android:id="@+id/btnxoa"
+            android:id="@+id/btnKiemTra"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Nhap so luong"
-            android:inputType="numberSigned|numberDecimal"/>
+            android:text="Kiem tra" />
+
+        <Button
+            android:id="@+id/btnXoa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Xoa" />
+
         <TextView
             android:id="@+id/txtKetQua"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="18sp"
-            android:padding="12dp"/>
+            android:padding="12dp" />
+
         <TextView
             android:id="@+id/txtMaLuot"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textStyle="bold"
             android:textSize="18sp"
-            android:padding="12dp"/>
+            android:textStyle="bold"
+            android:padding="12dp" />
 
     </LinearLayout>
 </ScrollView>
